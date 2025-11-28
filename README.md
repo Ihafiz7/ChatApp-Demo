@@ -7,7 +7,7 @@ A standalone, real-time chat service built with JWT authentication and WebSocket
 ![WebSocket](https://img.shields.io/badge/WebSocket-Real--time-blue)
 ![JWT](https://img.shields.io/badge/JWT-Security-yellow)
 
-## 🚀 Features
+## Features
 
 - **Secure Authentication** - JWT-based user authentication and authorization
 - **Real-time Communication** - WebSocket-powered instant messaging
